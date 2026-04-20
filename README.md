@@ -32,3 +32,8 @@ Opened a starter 485 times out of 1000 trials
 - Add more decks
 - Improve UI
 - Track multiple combo conditions
+
+## Disclaimer
+
+This project is a fan-made simulation tool for educational purposes only.  
+Yu-Gi-Oh is a trademark of Konami. This project is not affiliated with or endorsed by Konami.
